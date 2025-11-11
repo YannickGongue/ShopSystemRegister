@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "j6Ct2ruTamjQHXHCGakEv2qIxHkCHsNRIDANB3XUxuLArRh/I+/ppdMPrNVZNoVA2nIXkS/NghsUZO3t/oglmw==",
+  "dgSpecHash": "rkD9pvDV1LijFxeyEYGS630bS2kt1ZcjChhUikOjB5NGfw3hdsrIs0O2UqoAogvH+kWDDSGysneabezYJ13BTQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\vamic\\source\\repos\\ShopSystem\\ShopSystemRegister\\ShopApp\\ShopApp\\ShopApp.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\vamic\\source\\repos\\ShopSystem\\ShopSystemRegister\\ShopApp\\ShopApp\\ShopSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vamic\\.nuget\\packages\\system.data.sqlclient\\4.9.0\\system.data.sqlclient.4.9.0.nupkg.sha512"
+  ],
   "logs": []
 }

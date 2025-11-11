@@ -7,12 +7,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using ShopSystem.Controller;
 
-namespace ShopApp
+namespace ShopSystem
 {
-    public partial class Form1 : Form
+    public partial class CashRegister : Form
     {
-        public Form1()
+        private CashRegister 
+        public CashRegister()
         {
             InitializeComponent();
         }
